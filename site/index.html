@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HyprCircuit — скачать VPN для Android, Windows и macOS</title>
-  <meta name="description" content="HyprCircuit — быстрый VPN-клиент на Xray: REALITY, XHTTP, Yggdrasil. Скачать для Android, Windows и macOS. Ключ доступа выдаёт Telegram-бот.">
+  <meta name="description" content="HyprCircuit — быстрый VPN-клиент на Xray: REALITY, XHTTP, Yggdrasil. Скачать для Android, Windows и macOS. Ключ доступа активируется внутри приложения.">
   <link rel="canonical" href="https://hypr.meminxos.ru/">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
@@ -19,7 +19,7 @@
       <a href="#download">Скачать</a>
       <a href="#ios">iPhone</a>
       <a href="#security">Безопасность</a>
-      <a href="https://t.me/meminxos_bot" rel="noopener">Бот</a>
+      <a href="#faq">FAQ</a>
     </nav>
   </header>
 
@@ -30,11 +30,11 @@
         <h1>Интернет без границ.<br><span>Без лишнего шума.</span></h1>
         <p class="lead">
           HyprCircuit — клиент для Android, Windows и macOS на Xray: REALITY,
-          XHTTP, Yggdrasil и обычные VLESS-узлы. Один ключ из бота — и всё готово.
+          XHTTP, Yggdrasil и обычные VLESS-узлы. Один ключ доступа — и всё готово.
         </p>
         <div class="hero-actions">
           <a class="btn primary" href="#download">Скачать</a>
-          <a class="btn ghost" href="https://t.me/meminxos_bot" rel="noopener">Получить ключ</a>
+          <a class="btn ghost" href="#faq">Как подключиться</a>
         </div>
         <ul class="pills" aria-label="Технологии">
           <li>REALITY</li>
@@ -87,7 +87,7 @@
             <ol>
               <li>Скачай APK и открой файл.</li>
               <li>Разреши установку из этого источника, если Android спросит.</li>
-              <li>Получи ключ в боте <a href="https://t.me/meminxos_bot" rel="noopener">@meminxos_bot</a> и активируй его в приложении.</li>
+              <li>Вставь ключ доступа и активируй его в приложении.</li>
             </ol>
           </details>
         </article>
@@ -116,7 +116,7 @@
             <ol>
               <li>Распакуй архив в любую папку.</li>
               <li>Запусти <code>HyprCircuit.exe</code>.</li>
-              <li>Вставь ключ из бота и нажми «Активировать».</li>
+              <li>Вставь ключ доступа и нажми «Активировать».</li>
             </ol>
             <p class="note">Сборка пока без code-signing сертификата: SmartScreen может показать предупреждение. Сверь SHA-256 — он указан выше.</p>
           </details>
@@ -154,7 +154,7 @@
             <ol>
               <li>Открой DMG и перетащи <code>HyprCircuit.app</code> в Applications.</li>
               <li>Первый запуск: правый клик по приложению → «Открыть».</li>
-              <li>Вставь ключ из бота и нажми «Активировать».</li>
+              <li>Вставь ключ доступа и нажми «Активировать».</li>
             </ol>
             <p class="note">DMG без подписи и нотаризации Apple: Gatekeeper может предупредить. При подключении macOS запросит пароль для настройки системного прокси.</p>
           </details>
@@ -200,7 +200,7 @@
         </article>
         <article>
           <h3>Ключи отдельно</h3>
-          <p>Доступ к конфигам выдаёт бот. В приложении хранится только хеш ключа.</p>
+          <p>Доступ к конфигам — по ключу. В приложении хранится только хеш ключа.</p>
         </article>
         <article>
           <h3>Без ложных обещаний</h3>
@@ -219,15 +219,15 @@
         </p>
         <p>
           <strong>Уже сейчас работает:</strong> установи из App Store
-          <em>Happ</em>, <em>Streisand</em> или <em>V2Box</em> и добавь подписку,
-          которую пришлёт бот.
+          <em>Happ</em>, <em>Streisand</em> или <em>V2Box</em> и добавь свою
+          ссылку подписки.
         </p>
-        <a class="btn ghost" href="https://t.me/meminxos_bot" rel="noopener">Открыть бота</a>
       </div>
-      <figure class="qr-card">
-        <img src="/assets/bot-qr.png" alt="QR-код Telegram-бота @meminxos_bot" width="220" height="220">
-        <figcaption>@meminxos_bot</figcaption>
-      </figure>
+      <div class="ios-note">
+        <div class="ios-note-icon">◎</div>
+        <h3>Своя подписка</h3>
+        <p>В клиенте выбери «Добавить подписку» и вставь ссылку.</p>
+      </div>
     </section>
 
     <section id="faq" class="section faq">
@@ -237,7 +237,7 @@
       </div>
       <details>
         <summary>Нужен ли аккаунт?</summary>
-        <p>Нет. Доступ выдаётся ключом из Telegram-бота, регистрация по почте не нужна.</p>
+        <p>Нет. Доступ выдаётся ключом доступа, регистрация по почте не нужна.</p>
       </details>
       <details>
         <summary>Почему Windows-сборка в ZIP?</summary>
@@ -245,7 +245,15 @@
       </details>
       <details>
         <summary>Что с iOS?</summary>
-        <p>Пока используй Happ/Streisand/V2Box с подпиской из бота. Нативная версия появится после сборки и подписи Network Extension.</p>
+        <p>Пока используй Happ/Streisand/V2Box со своей ссылкой подписки. Нативная версия появится после сборки и подписи Network Extension.</p>
+      </details>
+      <details>
+        <summary>Почему у Ygg-профилей нет пинга?</summary>
+        <p>Ygg-профили находятся внутри оверлея Yggdrasil (адреса <code>200:…</code>). Обычный TCP-пинг до них не работает, пока не запущен транспорт yggstack. Поэтому приложение показывает <code>Ygg</code>, а не выдуманные миллисекунды.</p>
+      </details>
+      <details>
+        <summary>Как подключать Yggdrasil-пиры?</summary>
+        <p>Пиры не подключаются отдельно — это bootstrap-узлы оверлея. Выбери профиль <code>crychan-ygg-tcp</code> (или <code>crychan-ygg</code>), и приложение само поднимет yggstack и использует пиры. Список пиров нужен для диагностики: если пир недоступен, оверлей попробует следующий.</p>
       </details>
       <details>
         <summary>Как проверить, что файл не подменили?</summary>
@@ -260,7 +268,6 @@
       <span>HyprCircuit</span>
     </div>
     <p>© 2026 HyprCircuit. Сделано для своих.</p>
-    <a href="https://t.me/meminxos_bot" rel="noopener">@meminxos_bot</a>
   </footer>
 
   <script src="/app.js"></script>
