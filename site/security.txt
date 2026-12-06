@@ -1,0 +1,4 @@
+Contact: https://t.me/meminxos_bot
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: ru, en
+Canonical: https://hypr.meminxos.ru/security.txt
