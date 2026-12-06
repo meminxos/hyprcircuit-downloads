@@ -2,21 +2,21 @@
 
 Публичные сборки приложения HyprCircuit.
 
-- Android APK: release `v2.5.0`
-- Windows: release `pc-v2.7.0` (установщик и portable)
-- macOS DMG: release `pc-v2.7.0`
-- Linux AppImage / DEB: release `pc-v2.7.0`
+- Android APK: release `v2.5.1`
+- Windows: release `pc-v2.7.1` (установщик и portable)
+- macOS DMG: release `pc-v2.7.1`
+- Linux AppImage / DEB: release `pc-v2.7.1`
 
 SHA-256:
 
 ```
-8c05d85612c1ce134b9979a0d6d9706ffc7dcf2653c8ec4aea572831863e7945  HyprCircuit-2.5.0.apk
-e52ec369f485c4e46135907457c2de5ce8c8f2f42ddac495bb3e6414a278c009  HyprCircuit-Setup-2.7.0.exe
-6e0730313df95493af86bf30fa722f5ab57fe3e078df01446fb15e4462342a0a  HyprCircuit-2.7.0-win-x64.exe
-a27d9e23d6a6f60d0ddcd752eb15ce9fe311930337b07c74b884123097a3e826  HyprCircuit-2.7.0-arm64.dmg
-843e880333d880f9af28ad8789c92902af5523d1deaea5a41835b1d88274274a  HyprCircuit-2.7.0-x64.dmg
-3eae41bf1880acd32849bed47a9ef7f66e3c339206eee5aa50ac692b4d27dd0b  HyprCircuit-2.7.0-x86_64.AppImage
-be4fcec2e86eb9f3c2925b43abb527809528412e73d20a718e4a89a0ffc31211  HyprCircuit-2.7.0-amd64.deb
+f3c67c5db51c0511b6c6f02e7087f009d0e8466a7306106c5c82f553ba520dec  HyprCircuit-2.5.1.apk
+fa3322f3d8caba4924e01f307bef795ad040177c3da8044c398704c6fe136fc1  HyprCircuit-Setup-2.7.1.exe
+7f27fa73a663a1fa388a64b035640a973cf348442d5db5b8164a17da90b283aa  HyprCircuit-2.7.1-win-x64.exe
+a79d4450cf4ef794e454d0788a29f90a70f8590faf293d308aa6f6a8de33a04a  HyprCircuit-2.7.1-arm64.dmg
+375c4898dfd5e25fbf242874ddd57225791b7931e82d4f1146e072f23368d552  HyprCircuit-2.7.1-x64.dmg
+ae2b502fd8f16ce24329a2a3d2d041ce218af2cfcb77f7939212d9cf78e4ab5e  HyprCircuit-2.7.1-x86_64.AppImage
+3c98a3789657a7bc19538b8d763a65136af4beb0863954fc4ea5acb866f8f2bd  HyprCircuit-2.7.1-amd64.deb
 ```
 
 Сайт: https://hypr.meminxos.ru/
