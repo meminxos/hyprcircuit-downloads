@@ -3,8 +3,8 @@ const KNOWN = new Map([
   ['HyprCircuit-Xray-v2.3.0.apk', 'a961abb9f19a5bf8a2654033c30e16c2cf18dc6ef8524241bdaeae68590ffa1a'],
   ['HyprCircuit-Xray-v2.2.2.apk', 'c70150d5b6534f120bada7f46d2d55437439befb9240c991fb30e0cc3dcb573b'],
   ['HyprCircuit-Portable-2.6.1.zip', '1238861790a6c70c14a1dbad012808e30d9265458335efe04e047c9d6ab54852'],
-  ['HyprCircuit-2.6.1-arm64.dmg', '4285b2527a8b4257edf1f8b9989cf8dc993eb0c69f4b8a1dd816c47eb01b57b1'],
-  ['HyprCircuit-2.6.1-x64.dmg', '3a7c3c22fef6b629fb06ba2d272cb4a82ae07f2c93700ba4d68c8bae41e96213'],
+  ['HyprCircuit-2.6.1-arm64.dmg', 'a5d2f5a6481af7dede99be1ffd5fae59ef9a66b8921d8803ede86e3ce8d8642e'],
+  ['HyprCircuit-2.6.1-x64.dmg', 'bd826cb0a4ca13043229e975f58de1da2c0f55b3336489ea75ea702108613a52'],
   ['HyprCircuit-Portable-2.6.0.zip', '7cc3e275a04beeae65609f1ed402cf304525b037c7c13aa8d10fbbddb89ec0a7'],
 ]);
 
