@@ -1,4 +1,5 @@
 const KNOWN = new Map([
+  ['HyprCircuit-Xray-v2.3.0.apk', 'a961abb9f19a5bf8a2654033c30e16c2cf18dc6ef8524241bdaeae68590ffa1a'],
   ['HyprCircuit-Xray-v2.2.2.apk', 'c70150d5b6534f120bada7f46d2d55437439befb9240c991fb30e0cc3dcb573b'],
   ['HyprCircuit-Portable-2.6.0.zip', '7cc3e275a04beeae65609f1ed402cf304525b037c7c13aa8d10fbbddb89ec0a7'],
 ]);
