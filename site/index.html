@@ -121,6 +121,44 @@
             <p class="note">Сборка пока без code-signing сертификата: SmartScreen может показать предупреждение. Сверь SHA-256 — он указан выше.</p>
           </details>
         </article>
+
+        <article class="download-card mac-card">
+          <div class="card-head">
+            <div class="platform mac" aria-hidden="true">M</div>
+            <div>
+              <h3>macOS</h3>
+              <p>HyprCircuit PC · v2.6.1</p>
+            </div>
+          </div>
+          <ul class="meta">
+            <li>DMG · 252/261 МБ</li>
+            <li>macOS 12+</li>
+            <li>Apple Silicon + Intel</li>
+          </ul>
+          <div class="mac-actions">
+            <a class="btn primary" href="/downloads/HyprCircuit-2.6.1-arm64.dmg?v=1" download>Apple Silicon</a>
+            <a class="btn primary" href="/downloads/HyprCircuit-2.6.1-x64.dmg?v=1" download>Intel</a>
+          </div>
+          <div class="hash-row">
+            <span>SHA-256 ARM</span>
+            <code id="mac-arm-hash">4285b2527a8b4257edf1f8b9989cf8dc993eb0c69f4b8a1dd816c47eb01b57b1</code>
+            <button class="copy" type="button" data-copy="mac-arm-hash">Копировать</button>
+          </div>
+          <div class="hash-row">
+            <span>SHA-256 x64</span>
+            <code id="mac-x64-hash">3a7c3c22fef6b629fb06ba2d272cb4a82ae07f2c93700ba4d68c8bae41e96213</code>
+            <button class="copy" type="button" data-copy="mac-x64-hash">Копировать</button>
+          </div>
+          <details>
+            <summary>Как установить</summary>
+            <ol>
+              <li>Открой DMG и перетащи <code>HyprCircuit.app</code> в Applications.</li>
+              <li>Первый запуск: правый клик по приложению → «Открыть».</li>
+              <li>Вставь ключ из бота и нажми «Активировать».</li>
+            </ol>
+            <p class="note">DMG без подписи и нотаризации Apple: Gatekeeper может предупредить. При подключении macOS запросит пароль для настройки системного прокси.</p>
+          </details>
+        </article>
       </div>
     </section>
 
@@ -131,8 +169,8 @@
         <p>Хеш считается локально в браузере: файл никуда не загружается.</p>
       </div>
       <label class="file-input">
-        <span>Выбрать APK или ZIP</span>
-        <input id="verify-file" type="file" accept=".apk,.zip">
+        <span>Выбрать APK, ZIP или DMG</span>
+        <input id="verify-file" type="file" accept=".apk,.zip,.dmg">
       </label>
       <div id="verify-result" class="verify-result" role="status" aria-live="polite"></div>
     </section>

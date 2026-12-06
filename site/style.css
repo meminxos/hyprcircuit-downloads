@@ -241,6 +241,10 @@ h3 { margin: 0 0 8px; font-size: 1.05rem; font-weight: 700; }
 }
 .platform.android { background: linear-gradient(150deg, #3ddc84, #1f8f4e); }
 .platform.windows { background: linear-gradient(150deg, #58a6ff, #315bd6); }
+.platform.mac { background: linear-gradient(150deg, #e6edf7, #8b98ab); color: #0d1117; }
+.mac-card { grid-column: 1 / -1; }
+.mac-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 14px; }
+.mac-actions .btn { flex: 1 1 180px; }
 
 .meta {
   display: flex;
