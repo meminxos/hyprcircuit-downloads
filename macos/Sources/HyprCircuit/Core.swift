@@ -723,7 +723,8 @@ final class Core {
         var address = sockaddr_in()
         address.sin_family = sa_family_t(AF_INET)
         address.sin_port = in_port_t(UInt16(port).bigEndian)
-        if inet_pton(AF_INET, host, &address.sin_addr) != 1 { return nil }
+        let converted = host.withCString { inet_pton(AF_INET, $0, &address.sin_addr) }
+        if converted != 1 { return nil }
         let fd = socket(AF_INET, SOCK_STREAM, 0)
         if fd < 0 { return nil }
         defer { close(fd) }

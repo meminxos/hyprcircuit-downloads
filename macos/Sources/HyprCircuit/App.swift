@@ -92,6 +92,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKScriptMessageHandler
         let configuration = WKWebViewConfiguration()
         configuration.userContentController.add(self, name: "api")
         webView = WKWebView(frame: .zero, configuration: configuration)
+        webView.autoresizingMask = [.width, .height]
 
         window = NSWindow(
             contentRect: NSRect(x: 0, y: 0, width: 620, height: 860),

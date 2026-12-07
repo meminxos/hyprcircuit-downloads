@@ -1,8 +1,14 @@
 import Foundation
 
+#if arch(arm64)
+let APP_ARCH = "arm64"
+#else
+let APP_ARCH = "x64"
+#endif
+
 let APP_VERSION = "3.1.0"
 let APP_BASE = "https://meminxos.ru/s/b99b69f8c4467ce9/app"
-let UPDATE_MANIFEST = "https://meminxos.ru/s/b99b69f8c4467ce9/app-mac/latest.json"
+let UPDATE_MANIFEST = "https://meminxos.ru/s/b99b69f8c4467ce9/app-mac/latest-\(APP_ARCH).json"
 let HTTP_PORT = 20809
 let SOCKS_PORT = 20808
 let API_PORT = 20811
@@ -14,12 +20,6 @@ let BLOCKED_RE = try! NSRegularExpression(
     pattern: "Frankfurt|Франкфурт|Germany|Германия|(?:^|[^A-Za-z])DE(?:[^A-Za-z]|$)",
     options: [.caseInsensitive]
 )
-
-#if arch(arm64)
-let APP_ARCH = "arm64"
-#else
-let APP_ARCH = "x64"
-#endif
 
 enum AppPaths {
     static var base: URL {
