@@ -192,7 +192,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKScriptMessageHandler
         let executable = Bundle.main.executablePath ?? CommandLine.arguments[0]
         let escaped = executable.replacingOccurrences(of: "\\", with: "\\\\")
             .replacingOccurrences(of: "\"", with: "\\\"")
-        let script = "do shell script \"\(escaped) --tun-connect\" with administrator privileges"
+        let home = NSHomeDirectory()
+        let script = "do shell script \"HYPR_HOME=\(home) \(escaped) --tun-connect\" with administrator privileges"
         let process = Process()
         process.executableURL = URL(fileURLWithPath: "/usr/bin/osascript")
         process.arguments = ["-e", script]

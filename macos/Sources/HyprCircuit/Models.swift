@@ -52,6 +52,10 @@ enum AppPaths {
     static var yggConfig: URL { bin.appendingPathComponent("yggstack.json") }
 
     static var data: URL {
+        if let home = ProcessInfo.processInfo.environment["HYPR_HOME"], !home.isEmpty {
+            return URL(fileURLWithPath: home)
+                .appendingPathComponent("Library/Application Support/HyprCircuit", isDirectory: true)
+        }
         let support = FileManager.default.urls(for: .applicationSupportDirectory,
                                                in: .userDomainMask).first!
         return support.appendingPathComponent("HyprCircuit", isDirectory: true)
