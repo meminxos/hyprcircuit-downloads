@@ -2,7 +2,7 @@
 
 Публичные сборки приложения HyprCircuit.
 
-- Android APK: release `v2.8.4`
+- Android APK: release `v2.8.5`
 - Windows: release `pc-v3.0.2` (нативный клиент, установщик и portable zip)
 - macOS DMG: release `pc-v2.7.5`
 - Linux DEB / TAR.GZ: release `linux-v3.1.0`
@@ -10,7 +10,7 @@
 SHA-256:
 
 ```
-ec3ac19b7d1af4003e0b7a9810c8481c84f01390c7a6b13709b222132a90a8ef  HyprCircuit-2.8.4.apk
+83e4745f4e876d5dfd5926ea732b6a5d26d70cb16d29e64c448fdf6ffb24fed8  HyprCircuit-2.8.5.apk
 3b031604cc630f13c2abac66d6a1149e2cb95cce7cb362b83ed25be84b9a32fa  HyprCircuit-Setup-3.0.2.exe
 837d8d43568c52b7506041a0df5452b1f4425a455c8834db018327ce2d4a87f0  HyprCircuit-3.0.2-win-x64.zip
 156f0ebcae175d8646b86ec41d36cfd255dd6d31eb712145760395ea89c1b2ea  HyprCircuit-2.7.5-macos-arm64.dmg
