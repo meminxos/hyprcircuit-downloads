@@ -16,7 +16,7 @@ SHA-256:
 72314126964a4d4c312fca06aa4672c809046634e08b7ab4cbf3074823e17697  HyprCircuit-3.1.0-arm64.dmg
 733b011139eca9bcb474b898aa1681be87e10fc642b0fe687b8f8f106341a742  HyprCircuit-3.1.0-x64.dmg
 cc2b065d660864239ac9ded3d42cfdab019237c17637080b8c9335f57557d2a5  HyprCircuit-3.1.0-amd64.deb
-7b89d1b3db1e09c4deefa079d1cbdda4010358cf454acbaa0e67c69ddca06cf5  HyprCircuit-3.1.0-linux-x64.tar.gz
+474714bade7ce268007a139e5177c6b991cc72e0abd3d63c9281b3bad7ab1f22  HyprCircuit-3.1.0-linux-x64.tar.gz
 ```
 
 Сайт: https://hypr.meminxos.ru/

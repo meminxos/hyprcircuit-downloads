@@ -45,7 +45,11 @@ cp "$BUILD/hyprcircuit_${VERSION}_amd64.deb" "$DIST/"
 
 mkdir -p "$BUILD/tar/hyprcircuit"
 cp -r "$STAGE/opt/hyprcircuit/." "$BUILD/tar/hyprcircuit/"
-cp "$ROOT/linux/hyprcircuit" "$BUILD/tar/hyprcircuit/launch.sh"
+cat > "$BUILD/tar/hyprcircuit/launch.sh" <<'EOF'
+#!/bin/sh
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/hyprcircuit.py" "$@"
+EOF
 chmod +x "$BUILD/tar/hyprcircuit/launch.sh"
 tar -C "$BUILD/tar" -czf "$BUILD/hyprcircuit-${VERSION}-linux-x64.tar.gz" hyprcircuit
 cp "$BUILD/hyprcircuit-${VERSION}-linux-x64.tar.gz" "$DIST/"
