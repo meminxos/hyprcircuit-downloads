@@ -26,6 +26,7 @@ if [ ! -f "$ROOT/renderer/index.html" ]; then
     exit 1
 fi
 
+swift build -c release --arch "$SWIFT_ARCH"
 BIN_PATH="$(swift build -c release --arch "$SWIFT_ARCH" --show-bin-path)"
 
 rm -rf "$APP"
