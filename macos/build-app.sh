@@ -3,20 +3,22 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 VERSION="3.1.0"
-ARCH="$(uname -m)"
-if [ "$ARCH" = "x86_64" ]; then ARCH="x64"; fi
-if [ "$ARCH" != "arm64" ] && [ "$ARCH" != "x64" ]; then
-    echo "unsupported arch: $ARCH" >&2
+TARGET="${1:-$(uname -m)}"
+if [ "$TARGET" = "x86_64" ]; then TARGET="x64"; fi
+if [ "$TARGET" != "arm64" ] && [ "$TARGET" != "x64" ]; then
+    echo "unsupported arch: $TARGET" >&2
     exit 1
 fi
+SWIFT_ARCH="$TARGET"
+if [ "$TARGET" = "x64" ]; then SWIFT_ARCH="x86_64"; fi
 
 BUILD="$ROOT/.build"
 DIST="$ROOT/dist"
 APP="$BUILD/HyprCircuit.app"
-BIN_SRC="$ROOT/bin-mac/$ARCH"
+BIN_SRC="$ROOT/bin-mac/$TARGET"
 
 if [ ! -x "$BIN_SRC/xray" ]; then
-    echo "missing $BIN_SRC/xray (download runtime-mac-$ARCH.tar.gz)" >&2
+    echo "missing $BIN_SRC/xray (download runtime-mac-$TARGET.tar.gz)" >&2
     exit 1
 fi
 if [ ! -f "$ROOT/renderer/index.html" ]; then
@@ -24,11 +26,11 @@ if [ ! -f "$ROOT/renderer/index.html" ]; then
     exit 1
 fi
 
-swift build -c release
+BIN_PATH="$(swift build -c release --arch "$SWIFT_ARCH" --show-bin-path)"
 
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$ROOT/.build/release/HyprCircuit" "$APP/Contents/MacOS/HyprCircuit"
+cp "$BIN_PATH/HyprCircuit" "$APP/Contents/MacOS/HyprCircuit"
 cp "$ROOT/Info.plist" "$APP/Contents/Info.plist"
 cp -r "$ROOT/renderer" "$APP/Contents/Resources/renderer"
 cp "$ROOT/icon.png" "$APP/Contents/Resources/icon.png"
@@ -47,11 +49,11 @@ iconutil -c icns "$ICONSET" -o "$APP/Contents/Resources/icon.icns"
 mkdir -p "$DIST"
 codesign --force --deep --sign - "$APP" >/dev/null 2>&1 || true
 
-rm -f "$DIST/HyprCircuit-${VERSION}-${ARCH}.dmg"
+rm -f "$DIST/HyprCircuit-${VERSION}-${TARGET}.dmg"
 hdiutil create -volname "HyprCircuit" -srcfolder "$APP" -ov -format UDZO \
-    "$DIST/HyprCircuit-${VERSION}-${ARCH}.dmg" >/dev/null
+    "$DIST/HyprCircuit-${VERSION}-${TARGET}.dmg" >/dev/null
 
-rm -f "$DIST/HyprCircuit-${VERSION}-${ARCH}.zip"
-ditto -c -k --sequesterRsrc --keepParent "$APP" "$DIST/HyprCircuit-${VERSION}-${ARCH}.zip"
+rm -f "$DIST/HyprCircuit-${VERSION}-${TARGET}.zip"
+ditto -c -k --sequesterRsrc --keepParent "$APP" "$DIST/HyprCircuit-${VERSION}-${TARGET}.zip"
 
 ls -lh "$DIST"
