@@ -1,0 +1,36 @@
+name: Build macOS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-14
+            arch: arm64
+          - runner: macos-13
+            arch: x64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download runtime
+        run: |
+          curl -L --fail -o runtime.tar.gz \
+            "https://github.com/meminxos/hyprcircuit-downloads/releases/download/runtime-v1/runtime-mac-${{ matrix.arch }}.tar.gz"
+          tar -xzf runtime.tar.gz -C macos
+          ls -l macos/bin-mac/${{ matrix.arch }}
+
+      - name: Build app
+        run: |
+          chmod +x macos/build-app.sh
+          bash macos/build-app.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-${{ matrix.arch }}
+          path: macos/dist/*
+          if-no-files-found: error
