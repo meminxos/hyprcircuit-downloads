@@ -202,7 +202,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKScriptMessageHandler
         NSApplication.shared.terminate(nil)
     }
 
-    func quitApp() {
+    @objc func quitApp() {
         quitting = true
         NSApplication.shared.terminate(nil)
     }

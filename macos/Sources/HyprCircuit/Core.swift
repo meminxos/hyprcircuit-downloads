@@ -333,7 +333,7 @@ final class Core {
                     } else {
                         let host = nodeString(node, "host")
                         let port = nodeString(node, "protocol") == "hysteria2" ? 443 : nodeInt(node, "port")
-                        let result = tcpProbe(host, port, timeout: 2.5)
+                        let result = self.tcpProbe(host, port, timeout: 2.5)
                         node["ping"] = result ?? NSNull()
                         node["pingStatus"] = result == nil ? "error" : "ok"
                     }
