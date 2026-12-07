@@ -53,9 +53,6 @@ code {
 }
 .brand:hover { text-decoration: none; }
 
-.nav { font-size: 0.9rem; }
-.nav a { color: var(--muted); }
-.nav a:hover { color: var(--text); text-decoration: none; }
 
 .hero {
   max-width: 1080px;
