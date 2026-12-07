@@ -34,6 +34,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKScriptMessageHandler
                 }
             }
         }
+        if CommandLine.arguments.contains("--smoke") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 6) {
+                self.webView.evaluateJavaScript(
+                    "typeof window.api + ':' + document.body.innerText.slice(0,160)"
+                ) { result, error in
+                    print("SMOKE:", result ?? error?.localizedDescription ?? "nil")
+                    NSApplication.shared.terminate(nil)
+                }
+            }
+        }
     }
 
     func applicationWillTerminate(_ notification: Notification) {

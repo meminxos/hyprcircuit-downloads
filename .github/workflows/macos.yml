@@ -29,6 +29,11 @@ jobs:
           chmod +x macos/build-app.sh
           bash macos/build-app.sh ${{ matrix.arch }}
 
+      - name: Smoke test
+        run: |
+          APP="macos/.build/HyprCircuit.app/Contents/MacOS/HyprCircuit"
+          perl -e 'alarm 30; exec @ARGV' "$APP" --smoke
+
       - uses: actions/upload-artifact@v4
         with:
           name: macos-${{ matrix.arch }}
