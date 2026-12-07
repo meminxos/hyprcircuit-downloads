@@ -175,30 +175,6 @@ h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 700; }
 }
 .mac-actions .btn { flex: 1 1 130px; padding: 0 12px; }
 
-.hash-row {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 10px;
-  margin-top: 8px;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  background: rgba(8, 12, 18, 0.55);
-}
-.hash-row span { color: var(--muted); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; }
-.hash-row code { color: #9db4d4; }
-.copy {
-  padding: 4px 8px;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  background: transparent;
-  color: var(--muted);
-  font: inherit;
-  font-size: 0.7rem;
-  cursor: pointer;
-}
-.copy:hover { color: var(--text); border-color: #34506f; }
 
 .footer {
   display: flex;
@@ -221,10 +197,6 @@ h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 700; }
 }
 
 @media (max-width: 620px) {
-  .hash-row { grid-template-columns: 1fr auto; }
-  .hash-row span { grid-column: 1 / -1; }
-  .hash-row code { grid-column: 1 / -1; }
-  .copy { justify-self: end; }
 }
 
 @media (prefers-reduced-motion: reduce) {
