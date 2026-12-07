@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=HyprCircuit
+Comment=HyprCircuit VPN client
+Exec=hyprcircuit
+Icon=hyprcircuit
+Terminal=false
+Categories=Network;Security;
+Keywords=VPN;Proxy;Xray;
+StartupWMClass=hyprcircuit
