@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
-VERSION="3.1.0"
+VERSION="3.1.1"
 TARGET="${1:-$(uname -m)}"
 if [ "$TARGET" = "x86_64" ]; then TARGET="x64"; fi
 if [ "$TARGET" != "arm64" ] && [ "$TARGET" != "x64" ]; then
