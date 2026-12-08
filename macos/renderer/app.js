@@ -419,7 +419,9 @@ async function toggleConnect() {
     const message = String(e && e.message ? e.message : e);
     if (message.includes('TUN_MODE_NEEDS_ADMIN') || message.includes('TUN_ADMIN_REQUIRED')) {
       needAdmin = true;
-      error = 'Для TUN нужны права администратора. Нажми кнопку ниже и подтверди UAC.';
+      error = S && S.platform === 'darwin'
+        ? 'Для TUN нужны права администратора macOS. Нажми кнопку ниже и подтверди запрос системы.'
+        : 'Для TUN нужны права администратора. Нажми кнопку ниже и подтверди UAC.';
     } else {
       setError(e);
     }
@@ -441,6 +443,72 @@ async function setMode(mode) {
     setError(e);
   }
   render();
+}
+
+async function connectTun() {
+  if (busy || !S) return;
+  try {
+    if (S.connected) S = await window.api.disconnect();
+    S = await window.api.setMode('tun');
+    closeSettings();
+    const info = document.getElementById('system-vpn-overlay');
+    if (info) info.remove();
+    render();
+    await toggleConnect();
+  } catch (e) {
+    setError(e);
+    render();
+  }
+}
+
+function showSystemVpnInfo() {
+  const existing = document.getElementById('system-vpn-overlay');
+  if (existing) existing.remove();
+  const overlay = document.createElement('div');
+  overlay.className = 'overlay';
+  overlay.id = 'system-vpn-overlay';
+  overlay.innerHTML = `
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">Системная VPN</div>
+        <button class="modal-close" title="Закрыть">✕</button>
+      </div>
+      <p class="route-help">
+        Тумблер VPN в System Settings появляется только у приложения,
+        подписанного Apple, с provisioning profile и entitlement
+        Network Extension. Неподписанная сборка не может сохранить такую
+        конфигурацию — macOS вернёт permission denied.
+      </p>
+      <p class="route-help">
+        <b>Что доступно сейчас</b><br>
+        TUN-режим HyprCircuit — это полноценный туннель, но без записи
+        в System Settings. Подключение запросит права администратора.
+      </p>
+      <p class="route-help">
+        <b>Если нужен системный тумблер</b><br>
+        • подписанная версия с Network Extension (Apple Developer Program);<br>
+        • либо профиль .mobileconfig для IKEv2 / L2TP / IPSec —
+        только для нативного протокола, не для Xray.
+      </p>
+      <div class="route-footer">
+        <span></span>
+        <div class="route-footer-actions">
+          <button class="btn-secondary" type="button"
+            onclick="window.api.openExternal('https://developer.apple.com/documentation/technotes/tn3134-network-extension-provider-deployment')">
+            Документация Apple
+          </button>
+          <button class="primary route-save" type="button" onclick="connectTun()">
+            Подключиться в TUN
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+  overlay.querySelector('.modal-close').onclick = () => overlay.remove();
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) overlay.remove();
+  });
 }
 
 async function elevateApp() {
@@ -788,6 +856,20 @@ function openSettings() {
         Раздельное туннелирование: перечисленные домены и IP идут напрямую,
         мимо VPN. Локальная сеть всегда напрямую.
       </p>
+      ${
+        S.platform === 'darwin'
+          ? `<div class="settings-note">
+              <b>Системная VPN</b><br>
+              Тумблер в System Settings → VPN требует подписи Apple и
+              Network Extension. В этой сборке доступен TUN-режим: он
+              работает как VPN, но без системного тумблера.
+            </div>
+            <div class="route-footer-actions" style="margin:4px 0 12px;justify-content:flex-start">
+              <button class="btn-secondary" type="button" onclick="showSystemVpnInfo()">Подробнее</button>
+              <button class="btn-secondary" type="button" onclick="connectTun()">Подключиться в TUN</button>
+            </div>`
+          : ''
+      }
       <label class="settings-label">Домены — по одному в строке</label>
       <textarea id="settings-domains" class="settings-textarea" spellcheck="false"
         placeholder="gosuslugi.ru&#10;mos.ru&#10;sberbank.ru">${esc(domains)}</textarea>
