@@ -1,7 +1,7 @@
 {
-  "version": "2.9.23",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.23/HyprCircuit-2.9.23.apk",
-  "size": 49111228,
-  "sha256": "2564fc53934da5faee877bf14c61db9d8162bbfa200b6cd52c37a88b1b80e53b",
-  "notes": "Настройки: реальный пинг (RTT/jitter/потери), авто-failover, диагностика."
+  "version": "2.9.24",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.24/HyprCircuit-2.9.24.apk",
+  "size": 49113360,
+  "sha256": "ea8c14eeef3b488ebb7415efa3e2fa1096588b8b35ba2988be0c430b863b3fe9",
+  "notes": "Экспериментально: YouTube через локальный desync-прокси, по умолчанию выключено."
 }
