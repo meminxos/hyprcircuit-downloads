@@ -1,7 +1,7 @@
 {
-  "version": "2.9.27",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.27/HyprCircuit-2.9.27.apk",
-  "size": 49114480,
-  "sha256": "11f7096770f5f86abe4e96da0093f364f485a0596fb5d87b189d89248f02ef01",
-  "notes": "Экспериментальный YouTube desync с автоматическим откатом на VPN."
+  "version": "2.9.29",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.29/HyprCircuit-2.9.29.apk",
+  "size": 49113692,
+  "sha256": "5345e9274ef7e01890ce82d03430291e9ab170f248e8a2db205c1bc7a8a9b2fe",
+  "notes": "YouTube через RU-прокси, остальное — через VPN, с откатом на VPN."
 }
