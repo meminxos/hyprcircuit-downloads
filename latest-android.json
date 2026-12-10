@@ -1,7 +1,7 @@
 {
-  "version": "2.9.22",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.22/HyprCircuit-2.9.22.apk",
-  "size": 49083460,
-  "sha256": "5f3d5e9503b70d29be770d401d3e90e4f6362073c60cef8d5670846b2ae22689",
-  "notes": "Кнопка «Пинг» справа от активного конфига: реальный пинг активного входа."
+  "version": "2.9.23",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.23/HyprCircuit-2.9.23.apk",
+  "size": 49111228,
+  "sha256": "2564fc53934da5faee877bf14c61db9d8162bbfa200b6cd52c37a88b1b80e53b",
+  "notes": "Настройки: реальный пинг (RTT/jitter/потери), авто-failover, диагностика."
 }
