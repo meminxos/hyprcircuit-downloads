@@ -1,7 +1,7 @@
 {
-  "version": "2.9.30",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.30/HyprCircuit-2.9.30.apk",
-  "size": 49110744,
-  "sha256": "372ff19f08784148e7daf546e359013a92d4e3bffd76693334b0c3dad20a86b3",
-  "notes": "Список приложений для прямого обхода теперь сворачивается."
+  "version": "2.9.31",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.31/HyprCircuit-2.9.31.apk",
+  "size": 49142248,
+  "sha256": "9b08990f052702263941f39a96e41c851775e9338b52d3e581c1981960aa1773",
+  "notes": "Встроенная блокировка рекламы и трекеров (~4300 доменов). YouTube-вставки требуют ReVanced/Premium."
 }
