@@ -1,7 +1,7 @@
 {
-  "version": "2.9.20",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.20/HyprCircuit-2.9.20.apk",
-  "size": 49060096,
-  "sha256": "9fc6f3f773e70ca5a0ba9cf2f39e72302f83bba475389fb7a30b1d5af48b08ea",
-  "notes": "Выбор узлов сгруппирован: одна строка — страна и IP, внутри порты, транспорты и Yggdrasil. У каждой группы кнопка «Пинг»."
+  "version": "2.9.21",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.21/HyprCircuit-2.9.21.apk",
+  "size": 49075208,
+  "sha256": "fde946e5b3d0079632f1d79771c2c7ef2924ffc95eea6b4d1cd2b0ec97293743",
+  "notes": "Вход: публичные Yggdrasil-пиры с пингом. Группировка узлов по стране и IP."
 }
