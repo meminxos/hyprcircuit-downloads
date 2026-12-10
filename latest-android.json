@@ -1,0 +1,7 @@
+{
+  "version": "2.9.19",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.19/HyprCircuit-2.9.19.apk",
+  "size": 49038488,
+  "sha256": "cb0ab219c0b4708a86c97c4be4cc924fe768f8355caa0d2d915909eb0595f68b",
+  "notes": "Проверка обновлений теперь с резервным зеркалом на GitHub. Yggdrasil только во входящем узле, пинг по долгому нажатию."
+}
