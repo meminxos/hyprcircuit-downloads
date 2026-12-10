@@ -1,7 +1,7 @@
 {
-  "version": "2.9.29",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.29/HyprCircuit-2.9.29.apk",
-  "size": 49113692,
-  "sha256": "5345e9274ef7e01890ce82d03430291e9ab170f248e8a2db205c1bc7a8a9b2fe",
-  "notes": "YouTube через RU-прокси, остальное — через VPN, с откатом на VPN."
+  "version": "2.9.30",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.30/HyprCircuit-2.9.30.apk",
+  "size": 49110744,
+  "sha256": "372ff19f08784148e7daf546e359013a92d4e3bffd76693334b0c3dad20a86b3",
+  "notes": "Список приложений для прямого обхода теперь сворачивается."
 }
