@@ -1,7 +1,7 @@
 {
-  "version": "2.9.34",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.34/HyprCircuit-2.9.34.apk",
-  "size": 49176192,
-  "sha256": "6ed89ad74f74ed72bffd9d58f245fb3a37ba7a530522849fd2ca90d280050525",
-  "notes": "Новый экран обновления: градиентная кнопка, карточки Telegram/браузера, плавные переходы. Подписка с XHTTP/WS для Москвы/Томска."
+  "version": "2.9.35",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.35/HyprCircuit-2.9.35.apk",
+  "size": 49173028,
+  "sha256": "0d24b69b1f8562004b9dab1a3ea854e3ba0cb7681b8a8c6d12284d8181178bb9",
+  "notes": "Экран обновления стал аккуратнее: кнопка Telegram убрана, остался запасной вариант «В браузере»."
 }
