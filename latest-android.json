@@ -1,7 +1,7 @@
 {
-  "version": "2.9.35",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.35/HyprCircuit-2.9.35.apk",
-  "size": 49173028,
-  "sha256": "0d24b69b1f8562004b9dab1a3ea854e3ba0cb7681b8a8c6d12284d8181178bb9",
-  "notes": "Экран обновления стал аккуратнее: кнопка Telegram убрана, остался запасной вариант «В браузере»."
+  "version": "2.9.36",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.36/HyprCircuit-2.9.36.apk",
+  "size": 49167960,
+  "sha256": "1aabc7d6e5d52bc3d5e3c65301507629219adcc8be3a38317bc6e6f4700a568d",
+  "notes": "VPN: автовыбор больше не уходит в Yggdrasil и не предпочитает задушенный Cloudflare, кнопка «Подключить» активна во время пинга, группы серверов в «Маршруте» свёрнуты."
 }
