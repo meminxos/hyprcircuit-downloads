@@ -1,7 +1,7 @@
 {
-  "version": "2.9.36",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.36/HyprCircuit-2.9.36.apk",
-  "size": 49167960,
-  "sha256": "1aabc7d6e5d52bc3d5e3c65301507629219adcc8be3a38317bc6e6f4700a568d",
-  "notes": "VPN: автовыбор больше не уходит в Yggdrasil и не предпочитает задушенный Cloudflare, кнопка «Подключить» активна во время пинга, группы серверов в «Маршруте» свёрнуты."
+  "version": "2.9.37",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.37/HyprCircuit-2.9.37.apk",
+  "size": 49175932,
+  "sha256": "3756fe533fcf4d6c0971754ea73e0bce56074bda15d4d96f499bb5a25d3ed027",
+  "notes": "Подключение быстрее за счёт кэша пингов, кнопка «Пинг» показывает задержку всей цепочки, корректная остановка при перехвате VPN другим приложением."
 }
