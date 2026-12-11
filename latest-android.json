@@ -1,7 +1,7 @@
 {
-  "version": "2.9.32",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.32/HyprCircuit-2.9.32.apk",
-  "size": 49155596,
-  "sha256": "b53b5d2e3a043473999036b0404c5a989c72c377808ec7047ed02fdfd1f3a7b1",
-  "notes": "Предпочтение :2087/:4443 вместо флапающего :443, TLS-проверка REALITY, пресет банков/Госуслуг, защита OAuth/OpenAI/Exa."
+  "version": "2.9.33",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.33/HyprCircuit-2.9.33.apk",
+  "size": 49155584,
+  "sha256": "f9959274c055dfb0b37be33b981b52aefc010e2b49cc0ac2a23fce90d46272c2",
+  "notes": "Москва/Томск: XHTTP и WS через TLS; приоритет :2087/:4443, затем XHTTP/WS :8443, затем :443."
 }
