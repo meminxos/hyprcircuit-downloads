@@ -1,7 +1,7 @@
 {
-  "version": "2.9.33",
-  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.33/HyprCircuit-2.9.33.apk",
-  "size": 49155584,
-  "sha256": "f9959274c055dfb0b37be33b981b52aefc010e2b49cc0ac2a23fce90d46272c2",
-  "notes": "Москва/Томск: XHTTP и WS через TLS; приоритет :2087/:4443, затем XHTTP/WS :8443, затем :443."
+  "version": "2.9.34",
+  "url": "https://github.com/meminxos/hyprcircuit-downloads/releases/download/v2.9.34/HyprCircuit-2.9.34.apk",
+  "size": 49176192,
+  "sha256": "6ed89ad74f74ed72bffd9d58f245fb3a37ba7a530522849fd2ca90d280050525",
+  "notes": "Новый экран обновления: градиентная кнопка, карточки Telegram/браузера, плавные переходы. Подписка с XHTTP/WS для Москвы/Томска."
 }
